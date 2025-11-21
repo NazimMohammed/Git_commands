@@ -7,3 +7,8 @@
 >git add -A [command for untracked files to staged Areas]
 >git commit -m "message" [command for adding staged files to local respository]
 >git log [command for listing commit history].
+
+>git remote add name remote_path
+>git remote -v
+>git branch [list commit history]
+
