@@ -4,3 +4,6 @@
 >git config --global user.email" useremail@gmail.com" [coammand for adding email]
 >git init [initializing git in present working directory]
 >git status [list all untracked files]
+>git add -A [command for untracked files to staged Areas]
+>git commit -m "message" [command for adding staged files to local respository]
+>git log [command for listing commit history].
